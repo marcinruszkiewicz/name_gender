@@ -21,3 +21,6 @@ name_gender-*.tar
 
 # Temporary files, for example, from tests.
 /tmp/
+
+# Build script temp (mix build_data downloads zip here)
+/priv/build/

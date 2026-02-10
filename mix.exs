@@ -17,7 +17,7 @@ defmodule NameGender.MixProject do
   end
 
   def application do
-    [extra_applications: [:logger]]
+    [extra_applications: [:logger], mod: {NameGender.Application, []}]
   end
 
   defp deps do
@@ -28,12 +28,12 @@ defmodule NameGender.MixProject do
 
   defp description do
     "Lookup gender by first/given name. Returns :male, :female, :unisex, or nil. " <>
-      "English (UCI + FiveThirtyEight unisex) and Polish data embedded at compile time."
+      "Runtime binary data per language (e.g. English, Polish); easy to add more languages."
   end
 
   defp package do
     [
-      files: ["lib", "mix.exs", "README.md", "LICENSE"],
+      files: ["lib", "priv", "mix.exs", "README.md", "LICENSE"],
       licenses: ["Apache-2.0"],
       links: %{"GitHub" => @source_url},
       maintainers: []
